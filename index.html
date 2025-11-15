@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex | Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> 
+</head>
+<body>
+    <header>
+        <h1>ALEX<span style="color: red;"></span></h1>
+        <nav>
+            <a href="#home"><span>Home</span></a>
+            <a href="#about"><span>About</span></a>
+            <a href="#projects"><span>Project</span></a>
+            <a href="#contact"><span>Contact</span></a>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+        <img src="./icon.jpg" alt="Profile Picture">
+        <div class="hero-text">
+            <h2>
+                I am 
+                <span>
+                    <span>ALEX</span>
+                    <span>a Editor</span>
+                    <span>a Portfolio Designer</span>
+                    <span>a Ad Designer</span>
+                    <span>a Website Designer</span>
+                </span>
+            </h2>
+            <h2>Welcome to My Portfolio 👋</h2>
+    ling and technically sound.          <p>
+                Hi, I'm <strong>Alex</strong> — a creative professional specializing in <strong>editing, web design, ad design, and portfolio creation</strong>.<br>I turn ideas into engaging digital experiences 
+                Scroll down to learn more about me and my work!
+            </p>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-container">
+                <div class="about-image">
+                <img src="./sportsCar.jpg" alt="About Image">
+                </div>
+
+                <div class="about-text">
+                <p>
+                     I’m a creative designer and editor skilled in 
+  <strong>Photoshop, After Effects, Premiere Pro, DaVinci Resolve, CapCut PC, and Canva</strong>. 
+  I specialize in <strong>ad design, web design, and portfolio design</strong>, blending clean visuals with motion and storytelling 
+  to craft modern, engaging digital experiences.
+
+                </p>
+                </div>
+            </div>
+            
+            <!-- SKILLS SECTION -->
+            <div class="skills-section">
+            <h2>Skills</h2>
+
+            <!-- Creative Design & Motion Toolkit -->
+            <div class="skills-category">
+                <h3>💻Creative Design & Motion Toolkit </h3>
+                <div class="skills-grid">
+                <div class="skill"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg"alt="Adobe Photoshop"><span>Adobe Photoshop</span></div>
+                <div class="skill"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/2101px-Adobe_After_Effects_CC_icon.svg.png" alt="Adove after Effect"><span>Adobe After Effect</span></div>
+                <div class="skill"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Adobe_Audition_CC_icon_%282020%29.svg/1051px-Adobe_Audition_CC_icon_%282020%29.svg.png" alt="Adobe Audition" ><span>Adobe Audition</span></div>
+                <div class="skill"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/2101px-Adobe_Premiere_Pro_CC_icon.svg.png"alt="Adobe Premiere Pro"><span>Adobe Premiere Pro</span></div>
+                <div class="skill"><img src="https://www.rippletraining.com/wp-content/uploads/2018/02/davinci-resolve-logo.png"alt="DaVinci Resolve"><span>DaVinci Resolve</span></div>
+                <div class="skill"><img src="data:image/jpeg;base64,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"alt="Canva"><span>Canva</span></div>
+                </div>
+            </div>
+
+  <div class="skills-category">
+    <div class="skills-grid">
+      <div class="skill bright-bg"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREtV7dwzvAHr13vsXthJYvyDdvjIdthC52Vg&s" alt="Capcut PC"><span>Capcut PC</span></div>
+    
+
+        </section>
+
+
+
+
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+        
+    <!-- === Premium Thumbnail Showcase (Blur + Full View) === -->
+<div class="project-card premium-box">
+  <h3 class="project-title">Thumbnail Showcase</h3>
+  <p id="thumb-desc" class="project-desc">'I create all type of professional thumbnails- clen, catchy & click- worthy for YoyTub,Reels & Ads' .</p>
+
+  <div class="thumb-wrapper" onclick="openFullView()">
+    <img id="thumb-img" class="blurred" src="https://i.ytimg.com/vi/ScMzIvxBSi4/maxresdefault.jpg" alt="Thumbnail Preview">
+  </div>
+
+  <div class="btn-row">
+    <button class="view-btn" onclick="openFullView()">👁 View</button>
+    <button class="next-btn" onclick="nextThumb()">Next ➜</button>
+  </div>
+</div>
+
+<!-- === Fullscreen Viewer === -->
+<div id="full-viewer">
+  <span class="close-btn" onclick="closeFullView()">✕</span>
+  <img id="full-img" src="" alt="Full Thumbnail View">
+  <button class="next-full-btn" onclick="nextFullThumb()">⏭</button>
+</div>
+
+<style>
+  /* Main Card Style */
+  .premium-box {
+    background: linear-gradient(145deg, #0a0a0a, #151515);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 24px;
+    width: 360px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(0,0,0,0.7), inset 0 0 8px rgba(255,255,255,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .premium-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 40px rgba(0, 198, 255, 0.3);
+  }
+
+  .project-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  .project-desc {
+    font-size: 0.95rem;
+    color: #b5b5b5;
+    margin-bottom: 16px;
+  }
+
+  .thumb-wrapper {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+  }
+
+  .thumb-wrapper:hover {
+    transform: scale(1.02);
+  }
+
+  #thumb-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: filter 0.3s ease;
+  }
+
+  .blurred {
+    filter: blur(4px) brightness(0.6);
+  }
+
+  .btn-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  .view-btn, .next-btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+
+  .view-btn {
+    background: linear-gradient(90deg, #00c6ff, #00ffcc);
+    color: #000;
+  }
+
+  .next-btn {
+    background: #fff;
+    color: #000;
+  }
+
+  .view-btn:hover {
+    background: linear-gradient(90deg, #00ffcc, #00c6ff);
+  }
+
+  .next-btn:hover {
+    background: #00c6ff;
+    color: #fff;
+  }
+
+  /* === Fullscreen Viewer === */
+  #full-viewer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5,5,5,0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    flex-direction: column;
+  }
+
+  #full-img {
+    max-width: 90%;
+    max-height: 80%;
+    border-radius: 12px;
+    box-shadow: 0 0 40px rgba(0,255,255,0.2);
+  }
+
+  .close-btn {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+
+  .close-btn:hover {
+    color: #00e0ff;
+  }
+
+  .next-full-btn {
+    position: absolute;
+    top: 50%;
+    right: 50px;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.1);
+    color: #00eaff;
+    border: 2px solid #00eaff;
+    border-radius: 8px;
+    font-size: 1rem;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .next-full-btn:hover {
+    background: #00eaff;
+    color: #000;
+  }
+</style>
+
+<script>
+  const thumbnails = [
+    "https://i.ytimg.com/vi/oBXSvS2QKxU/maxresdefault.jpg",
+    "https://i.ytimg.com/vi/aQapL-SzODs/maxresdefault.jpg",
+    "https://i.ytimg.com/vi/Gmmzkuq3qBw/maxresdefault.jpg",
+    "https://i.ytimg.com/vi/dZiaP3zmwUw/maxresdefault.jpg",
+    "https://i.ytimg.com/vi/1isEkAmCAh0/maxresdefault.jpg"
+  ];
+
+  const descriptions = [
+    "MrBeast- Type Thumbnail Achieve 120 MILLION VIEWS.",
+    "MR. INDIAN HACKER-Type Thumbnail Achieve 5.8 MILLION VIWES.",
+    "DecordingYT- Type Thumbnail Achieve 820k VIWES.",
+    "youtugroW- Type Thumbnail Achieve 670k VIWES.",
+    "Triggered Insaan- Type Thumbnail Achieve 10.1 MILLION VIEWS."
+  ];
+
+  let current = 0;
+
+  function nextThumb() {
+    current = (current + 1) % thumbnails.length;
+    const img = document.getElementById("thumb-img");
+    const desc = document.getElementById("thumb-desc");
+    img.src = thumbnails[current];
+    desc.innerText = descriptions[current];
+  }
+
+  function openFullView() {
+    const viewer = document.getElementById("full-viewer");
+    const fullImg = document.getElementById("full-img");
+    fullImg.src = thumbnails[current];
+    viewer.style.display = "flex";
+  }
+
+  function closeFullView() {
+    document.getElementById("full-viewer").style.display = "none";
+  }
+
+  function nextFullThumb() {
+    current = (current + 1) % thumbnails.length;
+    document.getElementById("full-img").src = thumbnails[current];
+    document.getElementById("thumb-img").src = thumbnails[current];
+    document.getElementById("thumb-desc").innerText = descriptions[current];
+  } 
+
+</script>
+
+        </a>
+<!-- === Shorts / Reels Showcase (Vertical Video + Blur + Full View) === -->
+<div class="project-card premium-box">
+  <h3 class="project-title">Shorts / Reels Showcase</h3>
+  <p id="reel-desc" class="project-desc">Smooth aesthetic reel edits.</p>
+
+  <div class="reel-wrapper" onclick="openReelView()">
+    <video id="reel-preview" class="blurred" src="https://cdn.coverr.co/videos/coverr-a-man-dancing-3699/1080p.mp4" muted playsinline></video>
+  </div>
+
+  <div class="btn-row">
+    <button class="view-btn" onclick="openReelView()">👁 View</button>
+    <button class="next-btn" onclick="nextReel()">Next ➜</button>
+  </div>
+</div>
+
+<!-- === Fullscreen Reel Viewer === -->
+<div id="reel-viewer">
+  <span class="close-btn" onclick="closeReelView()">✕</span>
+  <video id="full-reel" controls playsinline></video>
+  <p id="full-reel-desc" class="full-desc"></p>
+
+  <div class="reel-nav">
+    <button onclick="prevReel()">⬅ Back</button>
+    <button onclick="nextReel()">Next ➜</button>
+  </div>
+</div>
+
+<style>
+  .reel-wrapper {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  #reel-preview {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: all 0.3s ease;
+  }
+  .blurred {
+    filter: blur(4px) brightness(0.6);
+  }
+
+  /* Fullscreen Viewer */
+  #reel-viewer {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(5,5,5,0.95);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 10000;
+  }
+  #full-reel {
+    max-width: 370px;
+    height: 80vh;
+    border-radius: 14px;
+    box-shadow: 0 0 30px rgba(0,255,255,0.25);
+  }
+  .close-btn {
+    position: absolute;
+    top: 25px; right: 35px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+  }
+  .full-desc {
+    color: #b5b5b5;
+    margin-top: 12px;
+    text-align: center;
+    font-size: 1rem;
+  }
+  .reel-nav {
+    margin-top: 14px;
+    display: flex;
+    gap: 14px;
+  }
+  .reel-nav button {
+    padding: 8px 18px;
+    border-radius: 8px;
+    background: #00eaff;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+  }
+</style>
+
+<script>
+  // Video Links (Vertical Format)
+  const reelVideos = [
+    "https://capcuttemplate.co.in/wp-content/uploads/2025/10/Alien-Jump-Capcut-Template-1.mp4",
+    "https://resource.flexclip.com/templates/video/720p/cinematic-history-documentary-news-trailer.mp4?v=1.1.2.4.0",
+    "https://github.com/bhaialex805-sys/VIDEO/blob/main/get%20(1).mp4?raw=1",
+    "https://github.com/bhaialex805-sys/VIDEO/blob/main/AQO3o_i6bWxKvgyKr8esWAzsnvKeKBLZbT041GhuQzE3zbECREbAwF-k16i1QsFVVrg7D2rUEnXunzcAFvvFl_qIpvlaPQAhYx18DzA.mp4?raw=2"
+  ];
+  // About Text for Each Reel
+  const reelAbout = [
+    "GYM- smooth motion graphics like this GIRL edit.",
+    "YOUTUB- Long video full motion graphics like this edit.",
+    "DOCUMENTARY- Sorts/reelS full smooth 3D motion graphics.",
+    "GYM- smooth motion graphics like this BOY edit.",
+  ];
+
+  let r = 0;
+
+  function nextReel() {
+    r = (r + 1) % reelVideos.length;
+    updateReel();
+  }
+
+  function prevReel() {
+    r = (r - 1 + reelVideos.length) % reelVideos.length;
+    updateReel();
+  }
+
+  function updateReel() {
+    document.getElementById("reel-preview").src = reelVideos[r];
+    document.getElementById("reel-desc").innerText = reelAbout[r];
+    document.getElementById("full-reel-desc").innerText = reelAbout[r];
+    document.getElementById("full-reel").src = reelVideos[r];
+  }
+
+  function openReelView() {
+    updateReel();
+    document.getElementById("reel-viewer").style.display = "flex";
+  }
+
+  function closeReelView() {
+    document.getElementById("full-reel").pause();
+    document.getElementById("reel-viewer").style.display = "none";
+  }
+
+  updateReel();
+</script>
+<!-- 🌐 Web Designing Showcase -->
+<div class="project-card web-box">
+  <h3 class="project-title">Web Designing Showcase</h3>
+  <p class="project-desc" id="web-desc">Modern responsive web layouts.</p>
+
+  <div class="web-preview">
+    <img id="web-image" 
+         src="https://images.unsplash.com/photo-1508830524289-0adcbe822b40"
+         alt="Website Preview">
+  </div>
+
+  <div class="btn-row">
+    <button class="view-btn" onclick="openWeb()">👁 View</button>
+    <button class="next-btn" onclick="nextWeb()">Next ➜</button>
+  </div>
+</div>
+
+<script>
+// 🖼 Image + Link + Description List
+const webProjects = [
+  {
+    image: "https://i.pinimg.com/1200x/ff/c5/90/ffc590ed762563ce4622121369f4c48d.jpg",
+    link:  "https://www.swiggy.com",
+    desc:  "Inspired by Swiggy - I create morden, premium websites like this."
+  },
+  {
+    image: "https://i.pinimg.com/736x/d3/ca/cd/d3cacd9c260bf5a2efb1c84a3397fc14.jpg",
+    link:  "https://www.flipkart.com",
+    desc:  "create- Flipkart-level speed, premimum UX/UI,and smart product architecture & we desing the same high - sandard, seamless shopping experience for your brand."
+  },
+  {
+    image: "https://play-lh.googleusercontent.com/3rT7JsPuWjgzm7Sa73Q87L-5PkgirC0qwJ8er5g2y3PFcJAW0ehdtNDxMcX4sZHFLFA",
+    link:  "https://www.eazydiner.com/prime",
+    desc:  "• EasyDiner-level smooth table booking flow, smart restaurant discovery, and clean premium UI/UX- We create high-standard, fast, and seamless reservation websites for your brand.."
+  },
+  {
+    image: "https://mir-s3-cdn-cf.behance.net/projects/404/b15a08229548471.Y3JvcCw4MDgsNjMyLDAsMA.png",
+    link:  "https://www.tajhotels.com",
+    desc:  "• Taj-style beautiful and easy hotel booking, just like a smooth and friendly experience • -We create clean, fast, and premium websites that feel truly 5-star.."
+  }
+];
+
+let w = 0;
+
+// 🟢 Open website in new tab
+function openWeb() {
+  window.open(webProjects[w].link, "_blank");
+}
+
+// 🔁 Next image + description
+function nextWeb() {
+  w = (w + 1) % webProjects.length;
+  document.getElementById("web-image").src = webProjects[w].image;
+  document.getElementById("web-desc").innerText = webProjects[w].desc;
+}
+</script>
+
+</script>
+<div class="portfolio-box">
+
+    <div class="project-card">
+        <h2 class="inside-title">Portfolio Showcase</h2> <!-- ✅ Heading now inside box -->
+
+        <h3 class="project-title">               </h3>
+        <p class="project-subtitle">Clean corporate UI structure.</p>
+        
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97" alt="Portfolio Preview">
+
+        <div class="button-group">
+            <button class="view-btn" onclick="openPortfolio()">View</button>
+            <button class="next-btn" onclick="nextPortfolio()">Next →</button>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    let portfolioLinks = [
+        "https://your-live-portfolio-link-1.com",
+        "https://your-live-portfolio-link-2.com",
+        "https://your-live-portfolio-link-3.com",
+        "https://your-live-portfolio-link-4.com"
+    ];
+
+    let index = 0;
+
+    function openPortfolio() {
+        window.open(portfolioLinks[index], "_blank");
+    }
+
+    function nextPortfolio() {
+        index = (index + 1) % portfolioLinks.length;
+    }
+</script>
+<!-- === Portfolio / Shorts Box (Preview blurred, open inside modal) === -->
+<div class="project-card premium-box portfolio-box">
+  <h3 class="project-title white-heading">Add Showcase</h3>
+  <p id="item-desc" class="project-desc">Modern portfolio preview (blurred). Click View to open full.</p>
+
+  <div class="preview-wrapper">
+    <!-- preview can be image, video or iframe thumbnail (we use video preview here) -->
+    <video id="preview-media" class="preview-media blurred" muted playsinline preload="metadata">
+      <!-- src will be set by JS -->
+    </video>
+  </div>
+
+  <div class="btn-row inside">
+    <button class="view-btn" id="viewBtn">👁 View</button>
+    <button class="next-btn" id="nextBtn">Next ➜</button>
+  </div>
+</div>
+
+<!-- === Inline Viewer Modal === -->
+<div id="inline-viewer" class="inline-viewer">
+  <span class="close-btn" id="closeViewer">✕</span>
+
+  <!-- container: JS will place either iframe or video here -->
+  <div class="viewer-content">
+    <div id="viewer-media-wrap">
+      <!-- elements will be created/inserted by JS -->
+    </div>
+
+    <p id="viewer-desc" class="viewer-desc"></p>
+
+    <div class="viewer-nav">
+      <button id="prevViewer">⬅ Prev</button>
+      <button id="nextViewer">Next ➜</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ====== Data: replace these sample links with your live portfolio / video links ======
+   - If a link ends with .mp4 (or .webm) it will be treated as a video file.
+   - If link contains 'youtube' or 'youtu.be' it will be embedded as YouTube (iframe).
+   - Otherwise it will be loaded in an iframe (works for normal websites/portfolio previews).
+*/
+const items = [
+  { url: "https://github.com/bhaialex805-sys/VIDEO/blob/main/efc719dffd5f2e2e541a12e543a5ef05.mp4?raw=4", type: "video", about: "We create clean and premium hadephone ads that make your product stand out." },
+  { url: "https://github.com/bhaialex805-sys/VIDEO/blob/main/cdaeb2b9979418ceafafce53c6642b75.mp4?raw=3", type: "video", about: "We creft tasty and aesthetic food ads that instantly grab attention." },
+  { url: "https://i.pinimg.com/736x/03/85/4d/03854d432dbbfa5131a4f91e3bf4c380.jpg", type: "youtube", about: "We desing all tyoe of food posters and banners with a clean, professional look." },
+  { url: "https://i.pinimg.com/736x/3b/ad/bf/3badbfd0464425207ef776df9e2f294d.jpg", type: "site", about: "From clarity to style - we create top-class headphone posters for your business." }
+];
+
+let idx = 0;
+
+/* Elements */
+const previewMedia = document.getElementById('preview-media');
+const itemDesc = document.getElementById('item-desc');
+const viewBtn = document.getElementById('viewBtn');
+const nextBtn = document.getElementById('nextBtn');
+
+const inlineViewer = document.getElementById('inline-viewer');
+const viewerWrap = document.getElementById('viewer-media-wrap');
+const viewerDesc = document.getElementById('viewer-desc');
+const closeViewer = document.getElementById('closeViewer');
+const prevViewer = document.getElementById('prevViewer');
+const nextViewer = document.getElementById('nextViewer');
+
+/* Utility: convert YouTube watch URL to embed URL */
+function toYouTubeEmbed(url) {
+  try {
+    const u = new URL(url);
+    if (u.hostname.includes('youtu.be')) {
+      return 'https://www.youtube.com/embed/' + u.pathname.slice(1) + '?autoplay=1&playsinline=1';
+    }
+    if (u.hostname.includes('youtube.com')) {
+      const v = u.searchParams.get('v');
+      return 'https://www.youtube.com/embed/' + v + '?autoplay=1&playsinline=1';
+    }
+  } catch (e) { /* ignore */ }
+  return url;
+}
+
+/* Update preview (inside box) - always show as muted video preview if the item is video; otherwise show blank poster */
+function updatePreview() {
+  const item = items[idx];
+  itemDesc.innerText = item.about || '';
+  // If video file, show as muted preview (but blurred and not playing)
+  if (item.url.match(/\.(mp4|webm|ogg)(\?.*)?$/i)) {
+    previewMedia.src = item.url;
+    previewMedia.style.display = 'block';
+  } else {
+    // For non-video, try to show a thumbnail fallback: create poster from youtube or blank
+    previewMedia.removeAttribute('src');
+    previewMedia.style.display = 'block';
+    // You can set a poster image here if you have one: previewMedia.poster = '...';
+  }
+  // keep blur class (preview must remain blurred)
+  previewMedia.classList.add('blurred');
+  previewMedia.pause();
+}
+
+/* Open inline viewer (modal) and load content */
+function openViewer() {
+  const item = items[idx];
+  viewerWrap.innerHTML = ''; // clear previous
+  viewerDesc.innerText = item.about || '';
+
+  if (item.type === 'video' || item.url.match(/\.(mp4|webm|ogg)(\?.*)?$/i)) {
+    // Create video element
+    const v = document.createElement('video');
+    v.setAttribute('controls', '');
+    v.setAttribute('playsinline', '');
+    v.style.maxWidth = '100%';
+    v.style.width = '100%';
+    v.style.height = '100%';
+    v.src = item.url;
+    // autoplay only when user opens viewer
+    v.autoplay = true;
+    viewerWrap.appendChild(v);
+    // remove blur on preview while modal is open (optional)
+    previewMedia.classList.remove('blurred');
+  } else {
+    // Use iframe for websites and youtube (converted to embed)
+    let src = item.url;
+    if (item.url.includes('youtube') || item.url.includes('youtu.be')) {
+      src = toYouTubeEmbed(item.url);
+    }
+    const iframe = document.createElement('iframe');
+    iframe.src = src;
+    iframe.setAttribute('allow', 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen');
+    iframe.setAttribute('allowfullscreen', '');
+    iframe.style.width = '100%';
+    iframe.style.height = '100%';
+    iframe.style.border = '0';
+    viewerWrap.appendChild(iframe);
+    previewMedia.classList.remove('blurred');
+  }
+
+  inlineViewer.style.display = 'flex';
+}
+
+/* Close viewer and stop media if any */
+function closeInlineViewer() {
+  // Pause any video inside viewer
+  const video = viewerWrap.querySelector('video');
+  if (video) {
+    video.pause();
+    video.src = '';
+  }
+  // Remove iframe src to stop audio or background
+  const iframe = viewerWrap.querySelector('iframe');
+  if (iframe) {
+    iframe.src = 'about:blank';
+  }
+  viewerWrap.innerHTML = '';
+  inlineViewer.style.display = 'none';
+  // restore preview blur
+  previewMedia.classList.add('blurred');
+}
+
+/* Navigation */
+function nextItem() {
+  idx = (idx + 1) % items.length;
+  updatePreview();
+}
+function prevItem() {
+  idx = (idx - 1 + items.length) % items.length;
+  updatePreview();
+}
+function nextItemInViewer() {
+  nextItem();
+  openViewer();
+}
+function prevItemInViewer() {
+  prevItem();
+  openViewer();
+}
+
+/* Events */
+viewBtn.addEventListener('click', (e) => { e.stopPropagation(); openViewer(); });
+nextBtn.addEventListener('click', (e) => { e.stopPropagation(); nextItem(); });
+previewMedia.addEventListener('click', openViewer);
+
+closeViewer.addEventListener('click', closeInlineViewer);
+nextViewer.addEventListener('click', (e) => { e.stopPropagation(); nextItemInViewer(); });
+prevViewer.addEventListener('click', (e) => { e.stopPropagation(); prevItemInViewer(); });
+
+/* Close on click outside viewer-content */
+inlineViewer.addEventListener('click', (ev) => {
+  if (ev.target === inlineViewer) closeInlineViewer();
+});
+
+/* Initialize preview */
+updatePreview();
+</script>
+
+
+
+    </div>
+</section>
+
+
+    <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Interested in working together or just want to say hi? Let’s connect!</p>
+
+            <div class="contact-links">
+                <a href="mailto:alexeditsofficial07@gmail.com?subject=I%20want%20to%20work%20with%20you&body=Hi%2C%20I%20am%20interested%20in%20your%20services." target="_blank">
+   <i class="fa-solid fa-envelope"></i> Email
+</a>
+                <a href="https://www.instagram.com/alexeditz_0007" target="_blank">
+                <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+                <a href="" target="_blank">
+                <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="https://www.threads.com/@programmer_elow" target="_blank">
+                <i class="fa-brands fa-threads"></i> Threads
+                </a>
+            </div>
+
+        </section>
+
+        <footer>© 2025 Elow. All Rights Reserved.</footer>
+
+
+    <script>
+        document.querySelectorAll('nav a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            const targetId = this.getAttribute('href').substring(1);
+            const targetSection = document.getElementById(targetId);
+
+            if (targetSection) {
+            window.scrollTo({
+                top: targetSection.offsetTop - 80, // offset for fixed header
+                behavior: 'smooth'
+            });
+            }
+        });
+        });
+    </script>
+
+</body>
+</html>
